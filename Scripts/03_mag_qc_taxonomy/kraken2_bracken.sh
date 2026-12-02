@@ -1,4 +1,8 @@
 #Kraken 2
+# NOTE: the original job script for the 2025 Kraken2/Bracken tables was not retained. The module and database path
+# below come from an earlier template. See docs/software_versions.md for the versions and database that are supported
+# by the retained evidence (Kraken2 2.1.3 reported in the manuscript; NeSI standard database built from the
+# 28 December 2024 release). Set them before re-running.
 
 #!/bin/bash -e
 #SBATCH --account       massey03212

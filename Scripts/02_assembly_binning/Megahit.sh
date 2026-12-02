@@ -9,7 +9,7 @@
 
 # Load MEGAHIT module
 module purge
-module load MEGAHIT/1.1.4-gimkl-2018b-Python-2.7.16
+module load MEGAHIT/1.2.9-gimkl-2022a-Python-3.10.5
 
 for file in *_R1_hostFilt.fastq.gz
   do

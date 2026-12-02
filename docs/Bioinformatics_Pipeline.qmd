@@ -1,5 +1,5 @@
 ---
-title: "Metagenomic analysis of Campylobacter at a wildlife–livestock–human interface in Uganda reveals novel species"
+title: "Genome-resolved metagenomics of Campylobacter at a wildlife–livestock–human interface in Uganda reveals novel species"
 author:
   - Valter Almeida
   - Matthew A. Knox

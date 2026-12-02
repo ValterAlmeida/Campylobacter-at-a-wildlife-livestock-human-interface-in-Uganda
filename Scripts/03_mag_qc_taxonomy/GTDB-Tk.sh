@@ -10,6 +10,7 @@
 #SBATCH --output        %x_%j.out
 
 module purge
-module load GTDB-Tk/2.1.0-gimkl-2020a-Python-3.9.9
+module load GTDB-Tk/2.4.0-foss-2023a-Python-3.11.6
+# Reference data used in the manuscript runs: GTDB R09-RS220 (r220), /opt/nesi/db/gtdbtk_220 (recorded in gtdbtk.log)
 
 gtdbtk classify_wf -x fa --cpus $SLURM_CPUS_PER_TASK --genome_dir _DASTool_bins/ --out_dir gtdbtk_out/
