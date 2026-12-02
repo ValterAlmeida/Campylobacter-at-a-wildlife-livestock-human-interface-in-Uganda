@@ -54,7 +54,7 @@ Kraken2 and Bracken output was combined and summarised with KrakenTools (https:/
 
 ## Citation
 
-Please cite this repository using the Zenodo DOI (to be added at release) and the manuscript. See `CITATION.cff`.
+Please cite this repository using the Zenodo DOI ([10.5281/zenodo.24737226](https://doi.org/10.5281/zenodo.24737226)) and the manuscript. See `CITATION.cff`.
 
 ## Licence
 

@@ -4,8 +4,8 @@ title: "Campylobacter-at-a-wildlife-livestock-human-interface-in-Uganda"
 abstract: "Custom code and scripts for the genome-resolved metagenomic analysis of Campylobacter at a wildlife-livestock-human interface in Uganda."
 type: software
 version: "1.0.0"
-# date-released: "YYYY-MM-DD"   (fill in on the day you publish the release)
-# doi: "10.5281/zenodo.XXXXXXX" (add after Zenodo gives you the DOI, then commit)
+date-released: "2026-12-02"
+doi: "10.5281/zenodo.24737226"
 repository-code: "https://github.com/ValterAlmeida/Campylobacter-at-a-wildlife-livestock-human-interface-in-Uganda"
 license: MIT
 authors:
