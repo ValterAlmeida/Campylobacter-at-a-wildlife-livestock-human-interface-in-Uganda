@@ -1,6 +1,6 @@
 # Campylobacter at a wildlife–livestock–human interface in Uganda
 
-Code for the manuscript "Genome-resolved metagenomics of Campylobacter at a wildlife–livestock–human interface in Uganda" (Almeida et al.). Campylobacter species are leading causes of bacterial gastroenteritis globally, but their diversity and transmission dynamics at wildlife–livestock–human interfaces are poorly understood. We investigated Campylobacter diversity across sympatric mountain gorillas, livestock and humans in Uganda, and assessed its clinical relevance in humans.
+Code for the manuscript "Genome-resolved metagenomics of Campylobacter at a wildlife–livestock–human interface in Uganda" (Almeida et al., Nature Communications, accepted 2026). Campylobacter species are leading causes of bacterial gastroenteritis globally, but their diversity and transmission dynamics at wildlife–livestock–human interfaces are poorly understood. We investigated Campylobacter diversity across sympatric mountain gorillas, livestock and humans in Uganda, and assessed its clinical relevance in humans.
 
 ## Repository layout
 
