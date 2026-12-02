@@ -992,7 +992,6 @@ pip install resfinder==4.7.2
 
 git clone https://bitbucket.org/genomicepidemiology/resfinder_db.git
 git clone https://bitbucket.org/genomicepidemiology/pointfinder_db.git
-# commit hashes used: [fill in from `git log -1 --format=%H` inside each cloned repo]
 
 module load BLAST/2.16.0-GCC-12.3.0
 python -m resfinder \
