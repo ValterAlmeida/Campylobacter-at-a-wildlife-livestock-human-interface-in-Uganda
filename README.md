@@ -21,15 +21,26 @@ The scripts were run on the NeSI/REANNZ high-performance computing platform with
 
 ## Figures and tables
 
+Scripts are in `Scripts/07_figures_stats/` (R, run locally). Paths inside the scripts are examples from the original runs and must be edited.
+
 | Item | Scripts |
 |---|---|
-| Supplementary Fig. 1, Supplementary Data 1 | `Scripts/05_mapping_abundance` (`01_` to `05_`) |
-| Fig. 1, 2 | TODO: add script(s) |
-| Fig. 3, Supplementary Fig. 2 and Supplementary Table 1 | TODO: add script(s) |
-| Fig. 4, Supplementary Fig. 6 | TODO: add script(s) |
-| Supplementary Fig. 3, 4, 5 | `Scripts/05_mapping_abundance` (`bt2_*`); TODO: add the alignment-score comparison script |
-| Supplementary Fig. 8, 9 | `Scripts/06_function_amr`; TODO: add the Fisher test script |
-| Source Data file | TODO: add the script that builds it |
+| Fig. 1 (tree view; the final tree was annotated in iTOL) | `fig1_tree/ggtree.R` |
+| Fig. 2 (ANI heatmap) | `fig2_ani/ANI_Heatmap.R` |
+| Fig. 3 (cattle vs goat, k-mer classification; Fisher and Wilcoxon tests) | `fig3_kmer_heatmap/Cattle_goat.R`, `Campy_Nat_comms.R` |
+| Supplementary Fig. 2 (k-mer classification, humans and gorillas) | `suppfig2_kmer_hosts/Human_species.R`, `Gorilla_species.R` |
+| Fig. 4a,b (abundance, healthcare vs community) | `fig4_human_abundance/Read_counts_abundances.R`, `Abundance_code_valter.R` |
+| Fig. 4c,d (C. infans and age, Cook's distance) | `fig4_human_abundance/Age_Abundance_code_valter_clean.R`, `Infans_age.R` |
+| Supplementary Fig. 6 (all unique MAGs) | `suppfig6_concatenated_mapping/Read_counts_concatenated_index.R` |
+| Supplementary Fig. 3 (C. jejuni mapping) | `suppfig3_cjejuni_mapping/` and `Scripts/05_mapping_abundance/bt2_*` |
+| Supplementary Fig. 4 (schematic), Supplementary Fig. 5 (alignment scores) | `suppfig4_5_schematic_alignment_score/` |
+| Supplementary Figs. 8 and 9 (metabolism, CAZy; Fisher tests) | `suppfig8_9_metabolism/` and `Scripts/06_function_amr/` |
+| Supplementary Tables 2 and 3 (AMR and virulence) | `amr_virulence/07_build_master_AMR_summary.R` and `Scripts/06_function_amr/` |
+| Coverage normalisation (Supplementary Fig. 1 validation) | `coverage_normalisation/norm_jgi_cov_table.py` |
+| Supplementary Fig. 1, Supplementary Data 1 | `Scripts/05_mapping_abundance/` (`01_` to `05_`) |
+| Source Data file (also the prevalence tests of Supplementary Table 1) | `source_data/build_source_data.py` |
+
+Fig. 1 tree inference was run with `Scripts/03_mag_qc_taxonomy/GTDB-Tk.sh` and `Scripts/04_phylogeny_ani/IQ-TREE2.sh`. The iTOL annotation and the Geneious primer alignment (Supplementary Fig. 7) were done in graphical interfaces and have no script.
 
 ## Data
 
